@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { ArrowLeft, Sparkles, Zap, Cloud, Heart, Star, Smile } from 'lucide-react'
+import { ArrowLeft, Sparkles, Cloud, Heart, Star } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { useState, useEffect } from 'react'
 
@@ -15,14 +15,6 @@ export default function ShowcasePage() {
     window.addEventListener('mousemove', handleMouseMove)
     return () => window.removeEventListener('mousemove', handleMouseMove)
   }, [])
-
-  const cards = [
-    { icon: Brain: Sparkles, title: 'AI Innovation', color: 'from-brand to-brand-light' },
-    { icon: Cloud, title: 'Weather Ready', color: 'from-cool to-cool/60' },
-    { icon: Heart, title: 'User Loved', color: 'from-accent to-accent/60' },
-  ]
-
-  const Brain = Sparkles
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-hidden">
@@ -45,7 +37,7 @@ export default function ShowcasePage() {
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center px-4 py-20 overflow-hidden">
-        {/* Animated Volverground */}
+        {/* Animated Background */}
         <div className="absolute inset-0 -z-10">
           <motion.div
             className="absolute top-0 left-1/4 w-96 h-96 bg-brand/10 rounded-full blur-3xl"
@@ -102,7 +94,7 @@ export default function ShowcasePage() {
               viewport={{ once: true }}
               whileHover={{ y: -10 }}
             >
-              {/* Gradient Volverground */}
+              {/* Gradient Background */}
               <div className="absolute inset-0 bg-gradient-to-br from-brand/20 via-transparent to-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
               {/* Glass Effect */}
@@ -227,7 +219,7 @@ export default function ShowcasePage() {
           {[
             { quote: 'KazeFit changed how I get dressed every day!', author: 'Sarah M.', rating: 5 },
             { quote: 'The AI recommendations are incredibly accurate.', author: 'James L.', rating: 5 },
-            { quote: 'Best fashion app I&apos;ve ever used.', author: 'Emma R.', rating: 5 },
+            { quote: 'Best fashion app I\'ve ever used.', author: 'Emma R.', rating: 5 },
           ].map((testimonial, i) => (
             <motion.div
               key={i}
@@ -243,7 +235,7 @@ export default function ShowcasePage() {
                   <Star key={j} className="w-4 h-4 fill-accent text-accent" />
                 ))}
               </div>
-              <p className="mb-4 italic text-muted-foreground">&quot;{testimonial.quote}&quot;</p>
+              <p className="mb-4 italic text-muted-foreground">"{testimonial.quote}"</p>
               <p className="font-semibold">{testimonial.author}</p>
             </motion.div>
           ))}
