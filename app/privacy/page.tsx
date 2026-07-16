@@ -141,8 +141,8 @@ export default function PrivacyPage() {
               </p>
               <div className="mt-4 p-4 bg-muted/50 rounded-lg">
                 <p><strong>Equipo de Privacidad de KazeFit</strong></p>
-                <p>Correo: privacy@kaze.app</p>
-                <p>Dirección: [Dirección de la Empresa]</p>
+                <p>Correo: emanuel.martinez24@est.unanleon.edu.ni</p>
+                <p>Dirección: Leon, Nicaragua</p>
               </div>
             </section>
 
