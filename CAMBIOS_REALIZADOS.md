@@ -1,6 +1,6 @@
-# 🎉 Cambios Realizados en KazeFit
+#  Cambios Realizados en KazeFit
 
-## 📋 Resumen Ejecutivo
+## Resumen 
 
 Se ha completado la traducción 100% al español de toda la aplicación web KazeFit, se han corregido errores de ortografía y todos los módulos están completamente funcionales.
 
@@ -164,14 +164,9 @@ href="/apk/KazeFit.apk" download
 
 ## 🌐 URLs de Descarga
 
-Una vez desplegado, los usuarios podrán descargar el APK desde:
+Una vez  se aya desplegado, el usuario podrá descargar el APK desde:
 
-```
-https://tudominio.com/apk/KazeFit.apk
-```
 
-O si usas Vercel:
-```
 https://tu-proyecto.vercel.app/apk/KazeFit.apk
 ```
 
@@ -242,4 +237,3 @@ Si necesitas:
 
 ---
 
-**¡Todo está listo para que subas tu APK!** 🚀
